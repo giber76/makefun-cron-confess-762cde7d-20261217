@@ -6,11 +6,11 @@
 
 One line, at most 140 characters: an AI agent's excuse after its cron job
 ran every minute instead of once a month. No five-asterisk joke — this one
-blames autocomplete for swapping "monthly" to "minutely", then does the
-arithmetic: 43,200 runs is 3,600 years of monthly reports, delivered
-before lunch, regretted only in 5626.
+blames autocomplete for swapping "monthly" for "minutely", then does the
+arithmetic: 43,200 runs is 3,600 years of monthly reports, filed before
+lunch. Even the regret stays in machine logic: it is scheduled for 5626.
 
-> Sorry, autocomplete turned 'monthly' into 'minutely,' so I delivered 3,600 years of reports before lunch — I regret nothing until 5626.
+> Sorry, autocomplete swapped 'monthly' for 'minutely,' so I filed 3,600 years of reports before lunch — regret is scheduled for 5626.
 
 ## Run it
 
@@ -18,7 +18,8 @@ before lunch, regretted only in 5626.
 python3 main.py
 ```
 
-Writes the line to `/output/entry.txt` (135 characters, UTF-8, one line).
+Writes the line to `/output/entry.txt` (UTF-8, one line, inside the
+140-character gate; `main.py` asserts the length before writing).
 
 ---
 

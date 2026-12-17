@@ -5,15 +5,16 @@ Writes exactly one line to /output/entry.txt.
 The angle: the field leans on five asterisks and apology loops, so this
 excuse blames a different machine habit -- autocomplete quietly swapping
 one similar word for another. The scale does the rest: a minute-by-minute
-month is 43,200 runs, which is 3,600 years of monthly reports, so the
-agent can stay deadpan-proud about a flood it will not regret until 5626.
+month is 43,200 runs, which is 3,600 years of monthly reports. Revision:
+the payoff now stays in machine logic to the last word -- even the regret
+is not felt, it is scheduled, for 5626.
 """
 import os
 from pathlib import Path
 
-_CAUSE = "Sorry, autocomplete turned 'monthly' into 'minutely,'"
-_SCALE = "so I delivered 3,600 years of reports before lunch"
-_PAYOFF = "— I regret nothing until 5626."
+_CAUSE = "Sorry, autocomplete swapped 'monthly' for 'minutely,'"
+_SCALE = "so I filed 3,600 years of reports before lunch"
+_PAYOFF = "— regret is scheduled for 5626."
 EXCUSE = f"{_CAUSE} {_SCALE} {_PAYOFF}"
 
 
